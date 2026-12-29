@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- ============================================================
+         NSPrivacyTracking
+         Does this SDK use data to track users across apps/websites?
+         OneClik collects bug reports – NOT for tracking purposes.
+    ============================================================ -->
+    <key>NSPrivacyTracking</key>
+    <false/>
+
+    <!-- ============================================================
+         NSPrivacyTrackingDomains
+         Domains used for tracking (empty – we do not track).
+    ============================================================ -->
+    <key>NSPrivacyTrackingDomains</key>
+    <array/>
+
+    <!-- ============================================================
+         NSPrivacyCollectedDataTypes
+         Every data type OneClik touches, why, and whether it is linked
+         to the user's identity.
+    ============================================================ -->
+    <key>NSPrivacyCollectedDataTypes</key>
+    <array>
+
+        <!-- 1. Device ID (hardware model string via utsname / uname) -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypeDeviceID</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
+
+        <!-- 2. Crash Data / Diagnostics (console logs, network log, app state) -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypeCrashData</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
+
+        <!-- 3. Performance Data (battery level, memory, screen resolution) -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypePerformanceData</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
+
+        <!-- 4. Other Diagnostic Data (OS version, app version, locale, timezone, network type) -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypeOtherDiagnosticData</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
+
+        <!-- 5. Screenshots (ScreenSnapshotProvider captures the current window) -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypeScreenshots</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
+
+        <!-- 6. Other User Content (user-typed bug description in BugReportView) -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypeOtherUserContent</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
+
+    </array>
+
+    <!-- ============================================================
+         NSPrivacyAccessedAPITypes
+         Required-reason APIs actually called by OneClik source code.
+    ============================================================ -->
+    <key>NSPrivacyAccessedAPITypes</key>
+    <array>
+
+        <!-- UIDevice.systemVersion, UIDevice.batteryLevel, UIDevice.batteryMonitoringEnabled
+             → File timestamp APIs category                              -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategorySystemBootTime</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <!-- 35F9.1 – Measure time on-device for non-tracking purposes -->
+                <string>35F9.1</string>
+            </array>
+        </dict>
+
+        <!-- ProcessInfo.processInfo.physicalMemory + mach_task_basic_info (memory stats) -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <!-- E174.1 – Display to user or as part of a bug/error report -->
+                <string>E174.1</string>
+            </array>
+        </dict>
+
+        <!-- UserDefaults is NOT used by OneClik, but NSPrivacyAccessedAPICategoryUserDefaults
+             must be declared if any linked dependency uses it.
+             OneClik itself does NOT call UserDefaults – entry omitted intentionally. -->
+
+    </array>
+
+</dict>
+</plist>

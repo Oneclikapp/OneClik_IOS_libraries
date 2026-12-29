@@ -1,0 +1,135 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.4 effective-5.10 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name OneClik -package-name oneclik
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
+import Combine
+import CoreMotion
+import Foundation
+import Foundation/*.Bundle*/
+import Foundation/*.ProcessInfo*/
+import Foundation/*.URL*/
+import Network
+import OSLog
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers final public class BugReporter {
+  public static let shared: OneClik.BugReporter
+  final public func initialize(config: OneClik.BugReporterConfig)
+  final public func showAfterUsageCheck()
+  final public func show()
+  final public func recordScreen(_ name: Swift.String)
+  final public func log(_ message: Swift.String, level: OneClik.LogEntry.Level = .log)
+  final public var logger: os.Logger {
+    get
+    set
+  }
+  @objc deinit
+}
+public struct BugReporterConfig : Swift.Sendable {
+  public enum Environment : Swift.Sendable {
+    case production
+    case staging
+    public static func == (a: OneClik.BugReporterConfig.Environment, b: OneClik.BugReporterConfig.Environment) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let environment: OneClik.BugReporterConfig.Environment
+  public let projectId: Swift.String
+  public let wsKey: Swift.String
+  public let enablesShakeToReport: Swift.Bool
+  public let enablesVerboseLogging: Swift.Bool
+  public init(isProduction: Swift.Bool, projectId: Swift.String, wsKey: Swift.String)
+}
+public struct DeviceInfo : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public let manufacturer: Swift.String
+  public let model: Swift.String
+  public let osVersion: Swift.String
+  public let appVersionName: Swift.String
+  public let appVersionCode: Swift.String
+  public let bundleIdentifier: Swift.String
+  public let screenResolution: Swift.String
+  public let pixelDensity: Swift.Double
+  public let availableMemory: Swift.String
+  public let totalMemory: Swift.String
+  public let batteryLevelPercent: Swift.Int
+  public let networkType: Swift.String
+  public let locale: Swift.String
+  public let timeZone: Swift.String
+  public static func == (a: OneClik.DeviceInfo, b: OneClik.DeviceInfo) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct AppState : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public var currentScreen: Swift.String
+  public var recentScreens: [Swift.String]
+  public var isInForeground: Swift.Bool
+  public var sessionDuration: Foundation.TimeInterval
+  public static func == (a: OneClik.AppState, b: OneClik.AppState) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct LogEntry : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public enum Level : Swift.String, Swift.Codable, Swift.Sendable {
+    case verbose, log, info, warn, error
+    public init?(rawValue: Swift.String)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public let level: OneClik.LogEntry.Level
+  public let message: Swift.String
+  public let date: Foundation.Date
+  public static func == (a: OneClik.LogEntry, b: OneClik.LogEntry) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct NetworkActivityEntry : Swift.Sendable {
+  public let url: Swift.String
+  public let method: Swift.String
+  public let statusCode: Swift.Int
+  public let requestHeaders: [Swift.String : Swift.String]
+  public let responseHeaders: [Swift.String : Swift.String]
+  public let responseBodyPreview: Swift.String?
+  public let durationMilliseconds: Swift.Double
+}
+public struct BugReport : Swift.Sendable {
+  public let title: Swift.String
+  public let description: Swift.String
+  public let deviceInfo: OneClik.DeviceInfo
+  public let appState: OneClik.AppState
+  public let consoleLogs: [OneClik.LogEntry]
+  public let screenshot: Foundation.Data?
+  public let createdAt: Foundation.Date
+  public init(title: Swift.String, description: Swift.String, deviceInfo: OneClik.DeviceInfo, appState: OneClik.AppState, consoleLogs: [OneClik.LogEntry], screenshot: Foundation.Data?, createdAt: Foundation.Date = Date())
+}
+public enum BugReporterError : Foundation.LocalizedError, Swift.Sendable {
+  case notInitialized
+  case alreadyPresenting
+  case noPresentableScene
+  case missingDescription
+  case invalidServerResponse
+  case server(statusCode: Swift.Int, message: Swift.String?)
+  case decoding(Swift.String)
+  case aiSummaryTimedOut
+  case aiSummaryEmpty
+  case aiUploadMissingJobIdentifier
+  public var errorDescription: Swift.String? {
+    get
+  }
+}
+extension SwiftUICore.View {
+  @_Concurrency.MainActor @preconcurrency public func bugReporterScreen(_ name: Swift.String) -> some SwiftUICore.View
+  
+}
+extension OneClik.BugReporterConfig.Environment : Swift.Equatable {}
+extension OneClik.BugReporterConfig.Environment : Swift.Hashable {}
+extension OneClik.LogEntry.Level : Swift.Equatable {}
+extension OneClik.LogEntry.Level : Swift.Hashable {}
+extension OneClik.LogEntry.Level : Swift.RawRepresentable {}

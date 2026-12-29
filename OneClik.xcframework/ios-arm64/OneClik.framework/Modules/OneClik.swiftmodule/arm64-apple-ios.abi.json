@@ -1,0 +1,5010 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "OneClik",
+    "printedName": "OneClik",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BugReporter",
+        "printedName": "BugReporter",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BugReporter",
+                "printedName": "OneClik.BugReporter",
+                "usr": "s:7OneClik11BugReporterC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik11BugReporterC6sharedACvpZ",
+            "mangledName": "$s7OneClik11BugReporterC6sharedACvpZ",
+            "moduleName": "OneClik",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporter",
+                    "printedName": "OneClik.BugReporter",
+                    "usr": "s:7OneClik11BugReporterC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik11BugReporterC6sharedACvgZ",
+                "mangledName": "$s7OneClik11BugReporterC6sharedACvgZ",
+                "moduleName": "OneClik",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(config:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BugReporterConfig",
+                "printedName": "OneClik.BugReporterConfig",
+                "usr": "s:7OneClik17BugReporterConfigV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik11BugReporterC10initialize6configyAA0cD6ConfigV_tF",
+            "mangledName": "$s7OneClik11BugReporterC10initialize6configyAA0cD6ConfigV_tF",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "showAfterUsageCheck",
+            "printedName": "showAfterUsageCheck()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik11BugReporterC19showAfterUsageCheckyyF",
+            "mangledName": "$s7OneClik11BugReporterC19showAfterUsageCheckyyF",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "show",
+            "printedName": "show()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik11BugReporterC4showyyF",
+            "mangledName": "$s7OneClik11BugReporterC4showyyF",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "recordScreen",
+            "printedName": "recordScreen(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik11BugReporterC12recordScreenyySSF",
+            "mangledName": "$s7OneClik11BugReporterC12recordScreenyySSF",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "log",
+            "printedName": "log(_:level:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Level",
+                "printedName": "OneClik.LogEntry.Level",
+                "hasDefaultArg": true,
+                "usr": "s:7OneClik8LogEntryV5LevelO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik11BugReporterC3log_5levelySS_AA8LogEntryV5LevelOtF",
+            "mangledName": "$s7OneClik11BugReporterC3log_5levelySS_AA8LogEntryV5LevelOtF",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik11BugReporterC6logger2os6LoggerVvp",
+            "mangledName": "$s7OneClik11BugReporterC6logger2os6LoggerVvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "Final",
+              "Lazy",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Logger",
+                    "printedName": "os.Logger",
+                    "usr": "s:2os6LoggerV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik11BugReporterC6logger2os6LoggerVvg",
+                "mangledName": "$s7OneClik11BugReporterC6logger2os6LoggerVvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Logger",
+                    "printedName": "os.Logger",
+                    "usr": "s:2os6LoggerV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik11BugReporterC6logger2os6LoggerVvs",
+                "mangledName": "$s7OneClik11BugReporterC6logger2os6LoggerVvs",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik11BugReporterC6logger2os6LoggerVvM",
+                "mangledName": "$s7OneClik11BugReporterC6logger2os6LoggerVvM",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7OneClik11BugReporterC",
+        "mangledName": "$s7OneClik11BugReporterC",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BugReporterConfig",
+        "printedName": "BugReporterConfig",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "Environment",
+            "printedName": "Environment",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "production",
+                "printedName": "production",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.BugReporterConfig.Environment.Type) -> OneClik.BugReporterConfig.Environment",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Environment",
+                        "printedName": "OneClik.BugReporterConfig.Environment",
+                        "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.BugReporterConfig.Environment.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Environment",
+                            "printedName": "OneClik.BugReporterConfig.Environment",
+                            "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO10productionyA2EmF",
+                "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO10productionyA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Var",
+                "name": "staging",
+                "printedName": "staging",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.BugReporterConfig.Environment.Type) -> OneClik.BugReporterConfig.Environment",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Environment",
+                        "printedName": "OneClik.BugReporterConfig.Environment",
+                        "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.BugReporterConfig.Environment.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Environment",
+                            "printedName": "OneClik.BugReporterConfig.Environment",
+                            "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO7stagingyA2EmF",
+                "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO7stagingyA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Environment",
+                    "printedName": "OneClik.BugReporterConfig.Environment",
+                    "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Environment",
+                    "printedName": "OneClik.BugReporterConfig.Environment",
+                    "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO2eeoiySbAE_AEtFZ",
+                "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO2eeoiySbAE_AEtFZ",
+                "moduleName": "OneClik",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO9hashValueSivp",
+                "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO9hashValueSivp",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO9hashValueSivg",
+                    "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO9hashValueSivg",
+                    "moduleName": "OneClik",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO4hash4intoys6HasherVz_tF",
+                "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO4hash4intoys6HasherVz_tF",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO",
+            "mangledName": "$s7OneClik17BugReporterConfigV11EnvironmentO",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "environment",
+            "printedName": "environment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Environment",
+                "printedName": "OneClik.BugReporterConfig.Environment",
+                "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik17BugReporterConfigV11environmentAC11EnvironmentOvp",
+            "mangledName": "$s7OneClik17BugReporterConfigV11environmentAC11EnvironmentOvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Environment",
+                    "printedName": "OneClik.BugReporterConfig.Environment",
+                    "usr": "s:7OneClik17BugReporterConfigV11EnvironmentO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik17BugReporterConfigV11environmentAC11EnvironmentOvg",
+                "mangledName": "$s7OneClik17BugReporterConfigV11environmentAC11EnvironmentOvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "projectId",
+            "printedName": "projectId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik17BugReporterConfigV9projectIdSSvp",
+            "mangledName": "$s7OneClik17BugReporterConfigV9projectIdSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik17BugReporterConfigV9projectIdSSvg",
+                "mangledName": "$s7OneClik17BugReporterConfigV9projectIdSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "wsKey",
+            "printedName": "wsKey",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik17BugReporterConfigV5wsKeySSvp",
+            "mangledName": "$s7OneClik17BugReporterConfigV5wsKeySSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik17BugReporterConfigV5wsKeySSvg",
+                "mangledName": "$s7OneClik17BugReporterConfigV5wsKeySSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "enablesShakeToReport",
+            "printedName": "enablesShakeToReport",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik17BugReporterConfigV20enablesShakeToReportSbvp",
+            "mangledName": "$s7OneClik17BugReporterConfigV20enablesShakeToReportSbvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik17BugReporterConfigV20enablesShakeToReportSbvg",
+                "mangledName": "$s7OneClik17BugReporterConfigV20enablesShakeToReportSbvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "enablesVerboseLogging",
+            "printedName": "enablesVerboseLogging",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik17BugReporterConfigV21enablesVerboseLoggingSbvp",
+            "mangledName": "$s7OneClik17BugReporterConfigV21enablesVerboseLoggingSbvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik17BugReporterConfigV21enablesVerboseLoggingSbvg",
+                "mangledName": "$s7OneClik17BugReporterConfigV21enablesVerboseLoggingSbvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(isProduction:projectId:wsKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BugReporterConfig",
+                "printedName": "OneClik.BugReporterConfig",
+                "usr": "s:7OneClik17BugReporterConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7OneClik17BugReporterConfigV12isProduction9projectId5wsKeyACSb_S2Stcfc",
+            "mangledName": "$s7OneClik17BugReporterConfigV12isProduction9projectId5wsKeyACSb_S2Stcfc",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7OneClik17BugReporterConfigV",
+        "mangledName": "$s7OneClik17BugReporterConfigV",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Network",
+        "printedName": "Network",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMotion",
+        "printedName": "CoreMotion",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeviceInfo",
+        "printedName": "DeviceInfo",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "manufacturer",
+            "printedName": "manufacturer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV12manufacturerSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV12manufacturerSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV12manufacturerSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV12manufacturerSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "model",
+            "printedName": "model",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV5modelSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV5modelSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV5modelSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV5modelSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "osVersion",
+            "printedName": "osVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV9osVersionSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV9osVersionSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV9osVersionSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV9osVersionSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "appVersionName",
+            "printedName": "appVersionName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV14appVersionNameSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV14appVersionNameSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV14appVersionNameSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV14appVersionNameSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "appVersionCode",
+            "printedName": "appVersionCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV14appVersionCodeSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV14appVersionCodeSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV14appVersionCodeSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV14appVersionCodeSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bundleIdentifier",
+            "printedName": "bundleIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV16bundleIdentifierSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV16bundleIdentifierSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV16bundleIdentifierSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV16bundleIdentifierSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "screenResolution",
+            "printedName": "screenResolution",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV16screenResolutionSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV16screenResolutionSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV16screenResolutionSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV16screenResolutionSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pixelDensity",
+            "printedName": "pixelDensity",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV12pixelDensitySdvp",
+            "mangledName": "$s7OneClik10DeviceInfoV12pixelDensitySdvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV12pixelDensitySdvg",
+                "mangledName": "$s7OneClik10DeviceInfoV12pixelDensitySdvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "availableMemory",
+            "printedName": "availableMemory",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV15availableMemorySSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV15availableMemorySSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV15availableMemorySSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV15availableMemorySSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "totalMemory",
+            "printedName": "totalMemory",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV11totalMemorySSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV11totalMemorySSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV11totalMemorySSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV11totalMemorySSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "batteryLevelPercent",
+            "printedName": "batteryLevelPercent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV19batteryLevelPercentSivp",
+            "mangledName": "$s7OneClik10DeviceInfoV19batteryLevelPercentSivp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV19batteryLevelPercentSivg",
+                "mangledName": "$s7OneClik10DeviceInfoV19batteryLevelPercentSivg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "networkType",
+            "printedName": "networkType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV11networkTypeSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV11networkTypeSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV11networkTypeSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV11networkTypeSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "locale",
+            "printedName": "locale",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV6localeSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV6localeSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV6localeSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV6localeSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "timeZone",
+            "printedName": "timeZone",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik10DeviceInfoV8timeZoneSSvp",
+            "mangledName": "$s7OneClik10DeviceInfoV8timeZoneSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik10DeviceInfoV8timeZoneSSvg",
+                "mangledName": "$s7OneClik10DeviceInfoV8timeZoneSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceInfo",
+                "printedName": "OneClik.DeviceInfo",
+                "usr": "s:7OneClik10DeviceInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7OneClik10DeviceInfoV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s7OneClik10DeviceInfoV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "OneClik",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik10DeviceInfoV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s7OneClik10DeviceInfoV6encode2toys7Encoder_p_tKF",
+            "moduleName": "OneClik",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceInfo",
+                "printedName": "OneClik.DeviceInfo",
+                "usr": "s:7OneClik10DeviceInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceInfo",
+                "printedName": "OneClik.DeviceInfo",
+                "usr": "s:7OneClik10DeviceInfoV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik10DeviceInfoV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7OneClik10DeviceInfoV2eeoiySbAC_ACtFZ",
+            "moduleName": "OneClik",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7OneClik10DeviceInfoV",
+        "mangledName": "$s7OneClik10DeviceInfoV",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AppState",
+        "printedName": "AppState",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "currentScreen",
+            "printedName": "currentScreen",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8AppStateV13currentScreenSSvp",
+            "mangledName": "$s7OneClik8AppStateV13currentScreenSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV13currentScreenSSvg",
+                "mangledName": "$s7OneClik8AppStateV13currentScreenSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV13currentScreenSSvs",
+                "mangledName": "$s7OneClik8AppStateV13currentScreenSSvs",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV13currentScreenSSvM",
+                "mangledName": "$s7OneClik8AppStateV13currentScreenSSvM",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "recentScreens",
+            "printedName": "recentScreens",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8AppStateV13recentScreensSaySSGvp",
+            "mangledName": "$s7OneClik8AppStateV13recentScreensSaySSGvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV13recentScreensSaySSGvg",
+                "mangledName": "$s7OneClik8AppStateV13recentScreensSaySSGvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV13recentScreensSaySSGvs",
+                "mangledName": "$s7OneClik8AppStateV13recentScreensSaySSGvs",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV13recentScreensSaySSGvM",
+                "mangledName": "$s7OneClik8AppStateV13recentScreensSaySSGvM",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInForeground",
+            "printedName": "isInForeground",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8AppStateV14isInForegroundSbvp",
+            "mangledName": "$s7OneClik8AppStateV14isInForegroundSbvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV14isInForegroundSbvg",
+                "mangledName": "$s7OneClik8AppStateV14isInForegroundSbvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV14isInForegroundSbvs",
+                "mangledName": "$s7OneClik8AppStateV14isInForegroundSbvs",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV14isInForegroundSbvM",
+                "mangledName": "$s7OneClik8AppStateV14isInForegroundSbvM",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sessionDuration",
+            "printedName": "sessionDuration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8AppStateV15sessionDurationSdvp",
+            "mangledName": "$s7OneClik8AppStateV15sessionDurationSdvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV15sessionDurationSdvg",
+                "mangledName": "$s7OneClik8AppStateV15sessionDurationSdvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV15sessionDurationSdvs",
+                "mangledName": "$s7OneClik8AppStateV15sessionDurationSdvs",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8AppStateV15sessionDurationSdvM",
+                "mangledName": "$s7OneClik8AppStateV15sessionDurationSdvM",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AppState",
+                "printedName": "OneClik.AppState",
+                "usr": "s:7OneClik8AppStateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7OneClik8AppStateV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s7OneClik8AppStateV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "OneClik",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik8AppStateV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s7OneClik8AppStateV6encode2toys7Encoder_p_tKF",
+            "moduleName": "OneClik",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppState",
+                "printedName": "OneClik.AppState",
+                "usr": "s:7OneClik8AppStateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppState",
+                "printedName": "OneClik.AppState",
+                "usr": "s:7OneClik8AppStateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik8AppStateV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7OneClik8AppStateV2eeoiySbAC_ACtFZ",
+            "moduleName": "OneClik",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7OneClik8AppStateV",
+        "mangledName": "$s7OneClik8AppStateV",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LogEntry",
+        "printedName": "LogEntry",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "Level",
+            "printedName": "Level",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "verbose",
+                "printedName": "verbose",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.LogEntry.Level.Type) -> OneClik.LogEntry.Level",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Level",
+                        "printedName": "OneClik.LogEntry.Level",
+                        "usr": "s:7OneClik8LogEntryV5LevelO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.LogEntry.Level.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Level",
+                            "printedName": "OneClik.LogEntry.Level",
+                            "usr": "s:7OneClik8LogEntryV5LevelO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik8LogEntryV5LevelO7verboseyA2EmF",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO7verboseyA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Var",
+                "name": "log",
+                "printedName": "log",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.LogEntry.Level.Type) -> OneClik.LogEntry.Level",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Level",
+                        "printedName": "OneClik.LogEntry.Level",
+                        "usr": "s:7OneClik8LogEntryV5LevelO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.LogEntry.Level.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Level",
+                            "printedName": "OneClik.LogEntry.Level",
+                            "usr": "s:7OneClik8LogEntryV5LevelO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik8LogEntryV5LevelO3logyA2EmF",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO3logyA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Var",
+                "name": "info",
+                "printedName": "info",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.LogEntry.Level.Type) -> OneClik.LogEntry.Level",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Level",
+                        "printedName": "OneClik.LogEntry.Level",
+                        "usr": "s:7OneClik8LogEntryV5LevelO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.LogEntry.Level.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Level",
+                            "printedName": "OneClik.LogEntry.Level",
+                            "usr": "s:7OneClik8LogEntryV5LevelO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik8LogEntryV5LevelO4infoyA2EmF",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO4infoyA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Var",
+                "name": "warn",
+                "printedName": "warn",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.LogEntry.Level.Type) -> OneClik.LogEntry.Level",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Level",
+                        "printedName": "OneClik.LogEntry.Level",
+                        "usr": "s:7OneClik8LogEntryV5LevelO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.LogEntry.Level.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Level",
+                            "printedName": "OneClik.LogEntry.Level",
+                            "usr": "s:7OneClik8LogEntryV5LevelO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik8LogEntryV5LevelO4warnyA2EmF",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO4warnyA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Var",
+                "name": "error",
+                "printedName": "error",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(OneClik.LogEntry.Level.Type) -> OneClik.LogEntry.Level",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Level",
+                        "printedName": "OneClik.LogEntry.Level",
+                        "usr": "s:7OneClik8LogEntryV5LevelO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "OneClik.LogEntry.Level.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Level",
+                            "printedName": "OneClik.LogEntry.Level",
+                            "usr": "s:7OneClik8LogEntryV5LevelO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7OneClik8LogEntryV5LevelO5erroryA2EmF",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO5erroryA2EmF",
+                "moduleName": "OneClik"
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(rawValue:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "OneClik.LogEntry.Level?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Level",
+                        "printedName": "OneClik.LogEntry.Level",
+                        "usr": "s:7OneClik8LogEntryV5LevelO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:7OneClik8LogEntryV5LevelO8rawValueAESgSS_tcfc",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO8rawValueAESgSS_tcfc",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Var",
+                "name": "rawValue",
+                "printedName": "rawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:7OneClik8LogEntryV5LevelO8rawValueSSvp",
+                "mangledName": "$s7OneClik8LogEntryV5LevelO8rawValueSSvp",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:7OneClik8LogEntryV5LevelO8rawValueSSvg",
+                    "mangledName": "$s7OneClik8LogEntryV5LevelO8rawValueSSvg",
+                    "moduleName": "OneClik",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:7OneClik8LogEntryV5LevelO",
+            "mangledName": "$s7OneClik8LogEntryV5LevelO",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "enumRawTypeName": "String",
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "RawRepresentable",
+                "printedName": "RawRepresentable",
+                "children": [
+                  {
+                    "kind": "TypeWitness",
+                    "name": "RawValue",
+                    "printedName": "RawValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:SY",
+                "mangledName": "$sSY"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Decodable",
+                "printedName": "Decodable",
+                "usr": "s:Se",
+                "mangledName": "$sSe"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Encodable",
+                "printedName": "Encodable",
+                "usr": "s:SE",
+                "mangledName": "$sSE"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "level",
+            "printedName": "level",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Level",
+                "printedName": "OneClik.LogEntry.Level",
+                "usr": "s:7OneClik8LogEntryV5LevelO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8LogEntryV5levelAC5LevelOvp",
+            "mangledName": "$s7OneClik8LogEntryV5levelAC5LevelOvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Level",
+                    "printedName": "OneClik.LogEntry.Level",
+                    "usr": "s:7OneClik8LogEntryV5LevelO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8LogEntryV5levelAC5LevelOvg",
+                "mangledName": "$s7OneClik8LogEntryV5levelAC5LevelOvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "message",
+            "printedName": "message",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8LogEntryV7messageSSvp",
+            "mangledName": "$s7OneClik8LogEntryV7messageSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8LogEntryV7messageSSvg",
+                "mangledName": "$s7OneClik8LogEntryV7messageSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "date",
+            "printedName": "date",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik8LogEntryV4date10Foundation4DateVvp",
+            "mangledName": "$s7OneClik8LogEntryV4date10Foundation4DateVvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik8LogEntryV4date10Foundation4DateVvg",
+                "mangledName": "$s7OneClik8LogEntryV4date10Foundation4DateVvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LogEntry",
+                "printedName": "OneClik.LogEntry",
+                "usr": "s:7OneClik8LogEntryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7OneClik8LogEntryV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s7OneClik8LogEntryV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "OneClik",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik8LogEntryV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s7OneClik8LogEntryV6encode2toys7Encoder_p_tKF",
+            "moduleName": "OneClik",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LogEntry",
+                "printedName": "OneClik.LogEntry",
+                "usr": "s:7OneClik8LogEntryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LogEntry",
+                "printedName": "OneClik.LogEntry",
+                "usr": "s:7OneClik8LogEntryV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7OneClik8LogEntryV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7OneClik8LogEntryV2eeoiySbAC_ACtFZ",
+            "moduleName": "OneClik",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7OneClik8LogEntryV",
+        "mangledName": "$s7OneClik8LogEntryV",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "NetworkActivityEntry",
+        "printedName": "NetworkActivityEntry",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "url",
+            "printedName": "url",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV3urlSSvp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV3urlSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV3urlSSvg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV3urlSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "method",
+            "printedName": "method",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV6methodSSvp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV6methodSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV6methodSSvg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV6methodSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "statusCode",
+            "printedName": "statusCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV10statusCodeSivp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV10statusCodeSivp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV10statusCodeSivg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV10statusCodeSivg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "requestHeaders",
+            "printedName": "requestHeaders",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV14requestHeadersSDyS2SGvp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV14requestHeadersSDyS2SGvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV14requestHeadersSDyS2SGvg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV14requestHeadersSDyS2SGvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "responseHeaders",
+            "printedName": "responseHeaders",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV15responseHeadersSDyS2SGvp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV15responseHeadersSDyS2SGvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV15responseHeadersSDyS2SGvg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV15responseHeadersSDyS2SGvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "responseBodyPreview",
+            "printedName": "responseBodyPreview",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV19responseBodyPreviewSSSgvp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV19responseBodyPreviewSSSgvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV19responseBodyPreviewSSSgvg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV19responseBodyPreviewSSSgvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "durationMilliseconds",
+            "printedName": "durationMilliseconds",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik20NetworkActivityEntryV20durationMillisecondsSdvp",
+            "mangledName": "$s7OneClik20NetworkActivityEntryV20durationMillisecondsSdvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik20NetworkActivityEntryV20durationMillisecondsSdvg",
+                "mangledName": "$s7OneClik20NetworkActivityEntryV20durationMillisecondsSdvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7OneClik20NetworkActivityEntryV",
+        "mangledName": "$s7OneClik20NetworkActivityEntryV",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BugReport",
+        "printedName": "BugReport",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "title",
+            "printedName": "title",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV5titleSSvp",
+            "mangledName": "$s7OneClik9BugReportV5titleSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV5titleSSvg",
+                "mangledName": "$s7OneClik9BugReportV5titleSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV11descriptionSSvp",
+            "mangledName": "$s7OneClik9BugReportV11descriptionSSvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV11descriptionSSvg",
+                "mangledName": "$s7OneClik9BugReportV11descriptionSSvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deviceInfo",
+            "printedName": "deviceInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceInfo",
+                "printedName": "OneClik.DeviceInfo",
+                "usr": "s:7OneClik10DeviceInfoV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV10deviceInfoAA06DeviceF0Vvp",
+            "mangledName": "$s7OneClik9BugReportV10deviceInfoAA06DeviceF0Vvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DeviceInfo",
+                    "printedName": "OneClik.DeviceInfo",
+                    "usr": "s:7OneClik10DeviceInfoV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV10deviceInfoAA06DeviceF0Vvg",
+                "mangledName": "$s7OneClik9BugReportV10deviceInfoAA06DeviceF0Vvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "appState",
+            "printedName": "appState",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AppState",
+                "printedName": "OneClik.AppState",
+                "usr": "s:7OneClik8AppStateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV8appStateAA03AppF0Vvp",
+            "mangledName": "$s7OneClik9BugReportV8appStateAA03AppF0Vvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AppState",
+                    "printedName": "OneClik.AppState",
+                    "usr": "s:7OneClik8AppStateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV8appStateAA03AppF0Vvg",
+                "mangledName": "$s7OneClik9BugReportV8appStateAA03AppF0Vvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "consoleLogs",
+            "printedName": "consoleLogs",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[OneClik.LogEntry]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LogEntry",
+                    "printedName": "OneClik.LogEntry",
+                    "usr": "s:7OneClik8LogEntryV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV11consoleLogsSayAA8LogEntryVGvp",
+            "mangledName": "$s7OneClik9BugReportV11consoleLogsSayAA8LogEntryVGvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[OneClik.LogEntry]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LogEntry",
+                        "printedName": "OneClik.LogEntry",
+                        "usr": "s:7OneClik8LogEntryV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV11consoleLogsSayAA8LogEntryVGvg",
+                "mangledName": "$s7OneClik9BugReportV11consoleLogsSayAA8LogEntryVGvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "screenshot",
+            "printedName": "screenshot",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV10screenshot10Foundation4DataVSgvp",
+            "mangledName": "$s7OneClik9BugReportV10screenshot10Foundation4DataVSgvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.Data?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV10screenshot10Foundation4DataVSgvg",
+                "mangledName": "$s7OneClik9BugReportV10screenshot10Foundation4DataVSgvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "createdAt",
+            "printedName": "createdAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik9BugReportV9createdAt10Foundation4DateVvp",
+            "mangledName": "$s7OneClik9BugReportV9createdAt10Foundation4DateVvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik9BugReportV9createdAt10Foundation4DateVvg",
+                "mangledName": "$s7OneClik9BugReportV9createdAt10Foundation4DateVvg",
+                "moduleName": "OneClik",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(title:description:deviceInfo:appState:consoleLogs:screenshot:createdAt:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BugReport",
+                "printedName": "OneClik.BugReport",
+                "usr": "s:7OneClik9BugReportV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceInfo",
+                "printedName": "OneClik.DeviceInfo",
+                "usr": "s:7OneClik10DeviceInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppState",
+                "printedName": "OneClik.AppState",
+                "usr": "s:7OneClik8AppStateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[OneClik.LogEntry]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LogEntry",
+                    "printedName": "OneClik.LogEntry",
+                    "usr": "s:7OneClik8LogEntryV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "hasDefaultArg": true,
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7OneClik9BugReportV5title11description10deviceInfo8appState11consoleLogs10screenshot9createdAtACSS_SSAA06DeviceH0VAA03AppJ0VSayAA8LogEntryVG10Foundation4DataVSgAR4DateVtcfc",
+            "mangledName": "$s7OneClik9BugReportV5title11description10deviceInfo8appState11consoleLogs10screenshot9createdAtACSS_SSAA06DeviceH0VAA03AppJ0VSayAA8LogEntryVG10Foundation4DataVSgAR4DateVtcfc",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7OneClik9BugReportV",
+        "mangledName": "$s7OneClik9BugReportV",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BugReporterError",
+        "printedName": "BugReporterError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "notInitialized",
+            "printedName": "notInitialized",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO14notInitializedyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO14notInitializedyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "alreadyPresenting",
+            "printedName": "alreadyPresenting",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO17alreadyPresentingyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO17alreadyPresentingyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "noPresentableScene",
+            "printedName": "noPresentableScene",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO18noPresentableSceneyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO18noPresentableSceneyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "missingDescription",
+            "printedName": "missingDescription",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO18missingDescriptionyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO18missingDescriptionyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "invalidServerResponse",
+            "printedName": "invalidServerResponse",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO21invalidServerResponseyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO21invalidServerResponseyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "server",
+            "printedName": "server",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> (Swift.Int, Swift.String?) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Int, Swift.String?) -> OneClik.BugReporterError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(statusCode: Swift.Int, message: Swift.String?)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "Swift.String?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO6serveryACSi_SSSgtcACmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO6serveryACSi_SSSgtcACmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "decoding",
+            "printedName": "decoding",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> (Swift.String) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> OneClik.BugReporterError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO8decodingyACSScACmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO8decodingyACSScACmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "aiSummaryTimedOut",
+            "printedName": "aiSummaryTimedOut",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO17aiSummaryTimedOutyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO17aiSummaryTimedOutyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "aiSummaryEmpty",
+            "printedName": "aiSummaryEmpty",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO14aiSummaryEmptyyA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO14aiSummaryEmptyyA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "aiUploadMissingJobIdentifier",
+            "printedName": "aiUploadMissingJobIdentifier",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OneClik.BugReporterError.Type) -> OneClik.BugReporterError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BugReporterError",
+                    "printedName": "OneClik.BugReporterError",
+                    "usr": "s:7OneClik16BugReporterErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OneClik.BugReporterError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BugReporterError",
+                        "printedName": "OneClik.BugReporterError",
+                        "usr": "s:7OneClik16BugReporterErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7OneClik16BugReporterErrorO28aiUploadMissingJobIdentifieryA2CmF",
+            "mangledName": "$s7OneClik16BugReporterErrorO28aiUploadMissingJobIdentifieryA2CmF",
+            "moduleName": "OneClik"
+          },
+          {
+            "kind": "Var",
+            "name": "errorDescription",
+            "printedName": "errorDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7OneClik16BugReporterErrorO16errorDescriptionSSSgvp",
+            "mangledName": "$s7OneClik16BugReporterErrorO16errorDescriptionSSSgvp",
+            "moduleName": "OneClik",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7OneClik16BugReporterErrorO16errorDescriptionSSSgvg",
+                "mangledName": "$s7OneClik16BugReporterErrorO16errorDescriptionSSSgvg",
+                "moduleName": "OneClik",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7OneClik16BugReporterErrorO",
+        "mangledName": "$s7OneClik16BugReporterErrorO",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "LocalizedError",
+            "printedName": "LocalizedError",
+            "usr": "s:10Foundation14LocalizedErrorP",
+            "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OneClik"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OneClik",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "View",
+        "printedName": "View",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "bugReporterScreen",
+            "printedName": "bugReporterScreen(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP7OneClikE17bugReporterScreenyQrSSF",
+            "mangledName": "$s7SwiftUI4ViewP7OneClikE17bugReporterScreenyQrSSF",
+            "moduleName": "OneClik",
+            "genericSig": "<τ_0_0 where τ_0_0 : SwiftUI.View>",
+            "sugared_genericSig": "<Self where Self : SwiftUI.View>",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:7SwiftUI4ViewP",
+        "mangledName": "$s7SwiftUI4ViewP",
+        "moduleName": "SwiftUICore",
+        "genericSig": "<τ_0_0.Body : SwiftUI.View>",
+        "sugared_genericSig": "<Self.Body : SwiftUI.View>",
+        "intro_Macosx": "10.15",
+        "intro_iOS": "13.0",
+        "intro_tvOS": "13.0",
+        "intro_watchOS": "6.0",
+        "declAttributes": [
+          "Preconcurrency",
+          "TypeEraser",
+          "TypeEraser",
+          "OriginallyDefinedIn",
+          "OriginallyDefinedIn",
+          "OriginallyDefinedIn",
+          "OriginallyDefinedIn",
+          "Available",
+          "Available",
+          "Available",
+          "Available",
+          "Custom"
+        ],
+        "isExternal": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/tmp\/claude-501\/s\/012982072187\/scratchpad\/dd-iOS\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OneClik\/IntermediateBuildFilesPath\/OneClik.build\/Release-iphoneos\/OneClik-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "kind": "StringLiteral",
+      "offset": 307,
+      "length": 17,
+      "value": "\"OneClik_OneClik\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/012982072187\/scratchpad\/dd-iOS\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OneClik\/IntermediateBuildFilesPath\/OneClik.build\/Release-iphoneos\/OneClik-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "kind": "Array",
+      "offset": 971,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/012982072187\/scratchpad\/dd-iOS\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OneClik\/IntermediateBuildFilesPath\/OneClik.build\/Release-iphoneos\/OneClik-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "kind": "StringLiteral",
+      "offset": 1498,
+      "length": 9,
+      "value": "\".bundle\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/012982072187\/scratchpad\/dd-iOS\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OneClik\/IntermediateBuildFilesPath\/OneClik.build\/Release-iphoneos\/OneClik-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "kind": "StringLiteral",
+      "offset": 1650,
+      "length": 45,
+      "value": "\"unable to find bundle named OneClik_OneClik\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Core\/BugReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 3081,
+      "length": 5,
+      "value": "\"App\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Core\/BugReporterConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 287,
+      "length": 22,
+      "value": "\"prod.api.oneclik.app\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Core\/BugReporterConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 351,
+      "length": 21,
+      "value": "\"dev.api.oneclik.app\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Core\/PopupGate.swift",
+      "kind": "BooleanLiteral",
+      "offset": 148,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "StringLiteral",
+      "offset": 184,
+      "length": 9,
+      "value": "\"Unknown\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "Array",
+      "offset": 241,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 282,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 357,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 458,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "Array",
+      "offset": 2877,
+      "length": 159,
+      "value": "[\"UIHostingController\", \"ModifiedContent\", \"NavigationStackHostingController\", \"PresentationHostingController\", \"ModalHostingController\"]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "Array",
+      "offset": 3092,
+      "length": 51,
+      "value": "[\"AnyView\", \"TupleView\", \"EmptyView\"]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "Array",
+      "offset": 4148,
+      "length": 293,
+      "value": "[\"AnyView\", \"ModifiedContent\", \"TupleView\", \"EmptyView\", \"UIHostingController\", \"_ConditionalContent\", \"ForEach\", \"NavigationStack\", \"NavigationView\", \"AnyHostingController\", \"LazyView\"]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "Array",
+      "offset": 4505,
+      "length": 158,
+      "value": "[\"Controller\", \"Coordinator\", \"Behavior\", \"Options\", \"Configuration\", \"Context\", \"Preference\", \"Storage\", \"Box\", \"Delegate\", \"Provider\"]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6271,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6309,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "StringLiteral",
+      "offset": 6489,
+      "length": 3,
+      "value": "\"<\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/AppStateTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6885,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/BugReporterURLProtocol.swift",
+      "kind": "StringLiteral",
+      "offset": 206,
+      "length": 30,
+      "value": "\"com.innowave.OneClik.handled\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleCapture.swift",
+      "kind": "IntegerLiteral",
+      "offset": 272,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleCapture.swift",
+      "kind": "IntegerLiteral",
+      "offset": 317,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleCapture.swift",
+      "kind": "BooleanLiteral",
+      "offset": 350,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleLogStore.swift",
+      "kind": "StringLiteral",
+      "offset": 176,
+      "length": 29,
+      "value": "\"com.innowave.BugReporterKit\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleLogStore.swift",
+      "kind": "Array",
+      "offset": 248,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 307,
+      "length": 3,
+      "value": "200"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ConsoleLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 634,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/DeviceInfoProvider.swift",
+      "kind": "StringLiteral",
+      "offset": 5947,
+      "length": 35,
+      "value": "\"BugReporterKit.NetworkPathMonitor\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/NetworkActivityLogger.swift",
+      "kind": "Array",
+      "offset": 199,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/NetworkActivityLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 229,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/NetworkActivityLogger.swift",
+      "kind": "Array",
+      "offset": 292,
+      "length": 111,
+      "value": "[\"authorization\", \"x-api-key\", \"x-ws-key\", \"cookie\", \"set-cookie\", \"x-auth-token\", \"api-key\", \"token\"]"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ScreenSnapshotProvider.swift",
+      "kind": "FloatLiteral",
+      "offset": 215,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ShakeGestureDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 424,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Diagnostics\/ShakeGestureDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 510,
+      "length": 3,
+      "value": "3.0"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Domain\/Network\/BugReportAPIClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 758,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Domain\/Network\/BugReportAPIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 813,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Domain\/Network\/BugReportAPIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 5230,
+      "length": 31,
+      "value": "\"Boundary-\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Domain\/Network\/BugReportAPIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 5260,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 206,
+      "length": 5,
+      "value": "\"Bug\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 231,
+      "length": 9,
+      "value": "\"Feature\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 261,
+      "length": 10,
+      "value": "\"Feedback\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 382,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 447,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 486,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/BugReportViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 1563,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 392,
+      "length": 8,
+      "value": "0x4A3AFF"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 511,
+      "length": 8,
+      "value": "0x8B82FF"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 629,
+      "length": 8,
+      "value": "0xF4F3FF"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 699,
+      "length": 8,
+      "value": "0x0F1320"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 751,
+      "length": 8,
+      "value": "0x5B6472"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 802,
+      "length": 8,
+      "value": "0x8A92A1"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 872,
+      "length": 8,
+      "value": "0xFFFFFF"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 923,
+      "length": 8,
+      "value": "0xF1F2F5"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 977,
+      "length": 8,
+      "value": "0xEEF0F3"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1022,
+      "length": 8,
+      "value": "0xE7E9EE"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1092,
+      "length": 8,
+      "value": "0x1F8A5B"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1142,
+      "length": 8,
+      "value": "0xE9F7F0"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1188,
+      "length": 8,
+      "value": "0xE8762E"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1238,
+      "length": 8,
+      "value": "0xFCEDE1"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1283,
+      "length": 8,
+      "value": "0xFF4757"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1332,
+      "length": 8,
+      "value": "0xFBE9EC"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1400,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1443,
+      "length": 2,
+      "value": "13"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1483,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/divyangpanchal\/Desktop\/Divyang IOS Project \/OneClik\/Sources\/OneClik\/Presentation\/OneClikTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1547,
+      "length": 1,
+      "value": "1"
+    }
+  ]
+}
