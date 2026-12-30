@@ -178,22 +178,12 @@ and App Store privacy details.
 | `BugReporter.shared` | The shared SDK instance. |
 | `.initialize(config:)` | Sets up the SDK. Call once, before any other API. |
 | `.show()` | Opens the report screen. |
-| `.showAfterUsageCheck()` | Opens the report screen if your account is within its billing period and screenshot quota; otherwise shows a brief banner. Used by the shake gesture. |
 | `.recordScreen(_:)` | Records the name of the current screen. |
 | `.log(_:level:)` | Adds a message to the logs included in reports. |
 | `.logger` | An `os.Logger` whose recent messages are included in reports. |
 | `View.bugReporterScreen(_:)` | SwiftUI modifier that records the screen name when the view appears. |
 | `BugReporterConfig(isProduction:projectId:wsKey:)` | The configuration passed to `initialize(config:)`. |
 
-## Environments
-
-| `isProduction` | Environment | Backend |
-|---|---|---|
-| `true` | Production | `https://prod.api.oneclik.app` |
-| `false` | Staging | `https://dev.api.oneclik.app` |
-
-Use `false` only in debug or internal builds. Reports sent to staging do not
-reach your production dashboard.
 
 ## Troubleshooting
 
@@ -209,4 +199,4 @@ reach your production dashboard.
 ## Support
 
 For credentials or integration help, contact your OneClik account
-representative or visit the OneClik dashboard.
+representative or visit https://oneclik.app/
